@@ -1,0 +1,5783 @@
+{
+ "summary": {
+  "yaml_valid": 99.33,
+  "workload_kept": 98.0,
+  "targets_pass": 78.67,
+  "no_new_failures": 95.33,
+  "strict": 74.33,
+  "per_control_fixed_pct": {
+   "C-0004": 97.6,
+   "C-0013": 98.7,
+   "C-0016": 97.4,
+   "C-0017": 100.0,
+   "C-0018": 100.0,
+   "C-0034": 58.3,
+   "C-0038": 100.0,
+   "C-0041": 100.0,
+   "C-0044": 100.0,
+   "C-0045": 92.6,
+   "C-0046": 100.0,
+   "C-0048": 93.6,
+   "C-0050": 97.8,
+   "C-0055": 96.2,
+   "C-0056": 100.0,
+   "C-0057": 100.0,
+   "C-0075": 40.6
+  },
+  "n": 300,
+  "missing_predictions": 0
+ },
+ "rows": [
+  {
+   "id": "ksfix2-test-00912",
+   "pair_type": "regression",
+   "targets": [
+    "C-0038"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00201",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0016",
+    "C-0050"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0004",
+    "C-0013",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0055",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01449",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0013",
+    "C-0034"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0004",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0050",
+    "C-0055",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01329",
+   "pair_type": "regression",
+   "targets": [
+    "C-0017",
+    "C-0075"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0075"
+   ],
+   "targets_pass": false,
+   "no_new_failures": true,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-00786",
+   "pair_type": "regression",
+   "targets": [
+    "C-0045",
+    "C-0048"
+   ],
+   "missing": false,
+   "yaml_valid": false,
+   "workload_kept": false,
+   "targets_pass": false,
+   "no_new_failures": false,
+   "output_failures": null,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-01105",
+   "pair_type": "regression",
+   "targets": [
+    "C-0016"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00417",
+   "pair_type": "regression",
+   "targets": [
+    "C-0013",
+    "C-0048"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01145",
+   "pair_type": "regression",
+   "targets": [
+    "C-0018"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00826",
+   "pair_type": "regression",
+   "targets": [
+    "C-0057"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01137",
+   "pair_type": "regression",
+   "targets": [
+    "C-0034"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01315",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0050"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0055",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00076",
+   "pair_type": "regression",
+   "targets": [
+    "C-0057"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00126",
+   "pair_type": "regression",
+   "targets": [
+    "C-0044"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00995",
+   "pair_type": "full_fix",
+   "targets": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0034",
+    "C-0050",
+    "C-0055"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0004",
+    "C-0018",
+    "C-0050",
+    "C-0056"
+   ],
+   "targets_pass": false,
+   "no_new_failures": true,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-01097",
+   "pair_type": "regression",
+   "targets": [
+    "C-0004"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00450",
+   "pair_type": "regression",
+   "targets": [
+    "C-0013"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01243",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0056"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0050",
+    "C-0055"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01155",
+   "pair_type": "regression",
+   "targets": [
+    "C-0018",
+    "C-0045",
+    "C-0048"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00696",
+   "pair_type": "regression",
+   "targets": [
+    "C-0034"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00418",
+   "pair_type": "regression",
+   "targets": [
+    "C-0034",
+    "C-0038"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01311",
+   "pair_type": "regression",
+   "targets": [
+    "C-0034",
+    "C-0075"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0075"
+   ],
+   "targets_pass": false,
+   "no_new_failures": true,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-00794",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0018",
+    "C-0050"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0034",
+    "C-0055",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00200",
+   "pair_type": "full_fix",
+   "targets": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0050",
+    "C-0055",
+    "C-0056"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0034"
+   ],
+   "targets_pass": false,
+   "no_new_failures": true,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-01367",
+   "pair_type": "regression",
+   "targets": [
+    "C-0034"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01168",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0004",
+    "C-0016"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0013",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0050",
+    "C-0055",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00977",
+   "pair_type": "regression",
+   "targets": [
+    "C-0013",
+    "C-0055"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0055"
+   ],
+   "targets_pass": false,
+   "no_new_failures": true,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-01412",
+   "pair_type": "regression",
+   "targets": [
+    "C-0017"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0018",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01160",
+   "pair_type": "regression",
+   "targets": [
+    "C-0017",
+    "C-0050"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00526",
+   "pair_type": "regression",
+   "targets": [
+    "C-0034"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0018",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01442",
+   "pair_type": "regression",
+   "targets": [
+    "C-0017",
+    "C-0075"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0075"
+   ],
+   "targets_pass": false,
+   "no_new_failures": true,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-00333",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0016",
+    "C-0041",
+    "C-0050"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0004",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0055",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00690",
+   "pair_type": "regression",
+   "targets": [
+    "C-0050"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00538",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0034"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0050",
+    "C-0055",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00543",
+   "pair_type": "regression",
+   "targets": [
+    "C-0045",
+    "C-0048",
+    "C-0075"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0018",
+    "C-0034",
+    "C-0056",
+    "C-0075"
+   ],
+   "targets_pass": false,
+   "no_new_failures": false,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-00470",
+   "pair_type": "regression",
+   "targets": [
+    "C-0038",
+    "C-0044",
+    "C-0056"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00658",
+   "pair_type": "regression",
+   "targets": [
+    "C-0045",
+    "C-0048",
+    "C-0056"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01052",
+   "pair_type": "full_fix",
+   "targets": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0050",
+    "C-0055",
+    "C-0056"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0034"
+   ],
+   "targets_pass": false,
+   "no_new_failures": true,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-00540",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0004",
+    "C-0013"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0050",
+    "C-0055",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00980",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0013",
+    "C-0017",
+    "C-0050"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0004",
+    "C-0018",
+    "C-0034",
+    "C-0050",
+    "C-0055",
+    "C-0056"
+   ],
+   "targets_pass": false,
+   "no_new_failures": true,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-01348",
+   "pair_type": "regression",
+   "targets": [
+    "C-0057"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01298",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0034",
+    "C-0050",
+    "C-0056"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0055"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00547",
+   "pair_type": "regression",
+   "targets": [
+    "C-0044",
+    "C-0046",
+    "C-0075"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0018",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01317",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0013",
+    "C-0056"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0004",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0050",
+    "C-0055"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00983",
+   "pair_type": "regression",
+   "targets": [
+    "C-0034",
+    "C-0044",
+    "C-0057"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0018",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00003",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0018",
+    "C-0045"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0034",
+    "C-0048",
+    "C-0050",
+    "C-0055",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01344",
+   "pair_type": "regression",
+   "targets": [
+    "C-0004",
+    "C-0048"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00289",
+   "pair_type": "regression",
+   "targets": [
+    "C-0041"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0018",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01014",
+   "pair_type": "full_fix",
+   "targets": [
+    "C-0004",
+    "C-0016",
+    "C-0017",
+    "C-0034",
+    "C-0041",
+    "C-0050",
+    "C-0055"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0018",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01043",
+   "pair_type": "regression",
+   "targets": [
+    "C-0017"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01098",
+   "pair_type": "regression",
+   "targets": [
+    "C-0038"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01330",
+   "pair_type": "regression",
+   "targets": [
+    "C-0046",
+    "C-0055"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01139",
+   "pair_type": "regression",
+   "targets": [
+    "C-0045",
+    "C-0048"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00296",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0017",
+    "C-0034"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0018",
+    "C-0050",
+    "C-0055",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00948",
+   "pair_type": "regression",
+   "targets": [
+    "C-0045",
+    "C-0048"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01240",
+   "pair_type": "regression",
+   "targets": [
+    "C-0038",
+    "C-0041"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01353",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0050"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0055",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00352",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0004",
+    "C-0055"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0050",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00524",
+   "pair_type": "regression",
+   "targets": [
+    "C-0034",
+    "C-0044"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0018",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00687",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0018",
+    "C-0056"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0034",
+    "C-0050",
+    "C-0055"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01119",
+   "pair_type": "regression",
+   "targets": [
+    "C-0013",
+    "C-0018",
+    "C-0046",
+    "C-0075"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00387",
+   "pair_type": "full_fix",
+   "targets": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0050",
+    "C-0055",
+    "C-0056"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00516",
+   "pair_type": "regression",
+   "targets": [
+    "C-0004",
+    "C-0013",
+    "C-0046"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0018",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00046",
+   "pair_type": "regression",
+   "targets": [
+    "C-0013"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01336",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0004",
+    "C-0034"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0050",
+    "C-0055",
+    "C-0056"
+   ],
+   "targets_pass": false,
+   "no_new_failures": true,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-00275",
+   "pair_type": "full_fix",
+   "targets": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0034",
+    "C-0050",
+    "C-0055"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0018",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00434",
+   "pair_type": "regression",
+   "targets": [
+    "C-0046"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0018",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01415",
+   "pair_type": "regression",
+   "targets": [
+    "C-0016",
+    "C-0050"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0018",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00221",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0034",
+    "C-0055"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0050",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00205",
+   "pair_type": "regression",
+   "targets": [
+    "C-0034",
+    "C-0050"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00759",
+   "pair_type": "regression",
+   "targets": [
+    "C-0004",
+    "C-0041"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00811",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0004",
+    "C-0017",
+    "C-0055"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0013",
+    "C-0016",
+    "C-0018",
+    "C-0034",
+    "C-0050",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00075",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0055"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0050",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00997",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0016",
+    "C-0055"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0004",
+    "C-0013",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0050",
+    "C-0055",
+    "C-0056"
+   ],
+   "targets_pass": false,
+   "no_new_failures": true,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-00041",
+   "pair_type": "regression",
+   "targets": [
+    "C-0041",
+    "C-0048"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00496",
+   "pair_type": "regression",
+   "targets": [
+    "C-0046"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0018",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00576",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0004",
+    "C-0013",
+    "C-0034"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0050",
+    "C-0055",
+    "C-0056"
+   ],
+   "targets_pass": false,
+   "no_new_failures": true,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-00659",
+   "pair_type": "regression",
+   "targets": [
+    "C-0057"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00105",
+   "pair_type": "regression",
+   "targets": [
+    "C-0013"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00617",
+   "pair_type": "regression",
+   "targets": [
+    "C-0016",
+    "C-0044",
+    "C-0050"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01183",
+   "pair_type": "regression",
+   "targets": [
+    "C-0017",
+    "C-0041",
+    "C-0050",
+    "C-0075"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0075"
+   ],
+   "targets_pass": false,
+   "no_new_failures": true,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-01199",
+   "pair_type": "regression",
+   "targets": [
+    "C-0038",
+    "C-0057"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00680",
+   "pair_type": "regression",
+   "targets": [
+    "C-0057"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01227",
+   "pair_type": "regression",
+   "targets": [
+    "C-0048"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00167",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0050"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0055",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00681",
+   "pair_type": "regression",
+   "targets": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0038"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01080",
+   "pair_type": "regression",
+   "targets": [
+    "C-0018",
+    "C-0048"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01141",
+   "pair_type": "regression",
+   "targets": [
+    "C-0046"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01247",
+   "pair_type": "regression",
+   "targets": [
+    "C-0041"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01282",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0013",
+    "C-0016",
+    "C-0050"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0004",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0055",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01256",
+   "pair_type": "regression",
+   "targets": [
+    "C-0041",
+    "C-0048"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0018",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": false,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-00471",
+   "pair_type": "regression",
+   "targets": [
+    "C-0016",
+    "C-0018",
+    "C-0041",
+    "C-0046",
+    "C-0057"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01025",
+   "pair_type": "regression",
+   "targets": [
+    "C-0017",
+    "C-0041",
+    "C-0046",
+    "C-0050"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0018",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00478",
+   "pair_type": "regression",
+   "targets": [
+    "C-0046"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00610",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0016",
+    "C-0018",
+    "C-0050"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0004",
+    "C-0013",
+    "C-0017",
+    "C-0034",
+    "C-0055",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00520",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0017",
+    "C-0034"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0013",
+    "C-0016",
+    "C-0018",
+    "C-0034",
+    "C-0055",
+    "C-0056"
+   ],
+   "targets_pass": false,
+   "no_new_failures": true,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-00903",
+   "pair_type": "regression",
+   "targets": [
+    "C-0016",
+    "C-0034",
+    "C-0057"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0018",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00707",
+   "pair_type": "regression",
+   "targets": [
+    "C-0048"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00422",
+   "pair_type": "regression",
+   "targets": [
+    "C-0017",
+    "C-0046",
+    "C-0048"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01409",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0013",
+    "C-0075"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0004",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0038",
+    "C-0050",
+    "C-0055",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00129",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0004",
+    "C-0016",
+    "C-0034"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0013",
+    "C-0017",
+    "C-0018",
+    "C-0050",
+    "C-0055",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00155",
+   "pair_type": "regression",
+   "targets": [
+    "C-0017",
+    "C-0048"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00374",
+   "pair_type": "regression",
+   "targets": [
+    "C-0045",
+    "C-0048",
+    "C-0055"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0018",
+    "C-0034",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": false,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-00395",
+   "pair_type": "regression",
+   "targets": [
+    "C-0004",
+    "C-0017",
+    "C-0041",
+    "C-0044"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00231",
+   "pair_type": "regression",
+   "targets": [
+    "C-0016",
+    "C-0056"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00859",
+   "pair_type": "regression",
+   "targets": [
+    "C-0044",
+    "C-0057"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0018",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01109",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0018"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0034",
+    "C-0050",
+    "C-0055"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01443",
+   "pair_type": "regression",
+   "targets": [
+    "C-0013",
+    "C-0045",
+    "C-0046",
+    "C-0048"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01217",
+   "pair_type": "regression",
+   "targets": [
+    "C-0044",
+    "C-0057"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0018",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01040",
+   "pair_type": "regression",
+   "targets": [
+    "C-0045",
+    "C-0048"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0018",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": false,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-00176",
+   "pair_type": "regression",
+   "targets": [
+    "C-0018",
+    "C-0038"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01444",
+   "pair_type": "regression",
+   "targets": [
+    "C-0018"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00472",
+   "pair_type": "regression",
+   "targets": [
+    "C-0013",
+    "C-0041",
+    "C-0045",
+    "C-0048",
+    "C-0055"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0018",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": false,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-00244",
+   "pair_type": "regression",
+   "targets": [
+    "C-0016",
+    "C-0018",
+    "C-0046"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00363",
+   "pair_type": "regression",
+   "targets": [
+    "C-0046",
+    "C-0057",
+    "C-0075"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0075"
+   ],
+   "targets_pass": false,
+   "no_new_failures": true,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-00798",
+   "pair_type": "regression",
+   "targets": [
+    "C-0016",
+    "C-0044",
+    "C-0056"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0034"
+   ],
+   "targets_pass": true,
+   "no_new_failures": false,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-01351",
+   "pair_type": "full_fix",
+   "targets": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0050",
+    "C-0055",
+    "C-0056"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0034"
+   ],
+   "targets_pass": false,
+   "no_new_failures": true,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-01251",
+   "pair_type": "regression",
+   "targets": [
+    "C-0046"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01334",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0018"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0034",
+    "C-0050",
+    "C-0055",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00367",
+   "pair_type": "regression",
+   "targets": [
+    "C-0038"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00847",
+   "pair_type": "regression",
+   "targets": [
+    "C-0050"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00833",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0017",
+    "C-0055"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0018",
+    "C-0034",
+    "C-0050",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00247",
+   "pair_type": "regression",
+   "targets": [
+    "C-0004",
+    "C-0017",
+    "C-0038"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00456",
+   "pair_type": "regression",
+   "targets": [
+    "C-0004",
+    "C-0038",
+    "C-0046",
+    "C-0057"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00633",
+   "pair_type": "regression",
+   "targets": [
+    "C-0046"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01382",
+   "pair_type": "regression",
+   "targets": [
+    "C-0050",
+    "C-0055"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00293",
+   "pair_type": "full_fix",
+   "targets": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0034",
+    "C-0050",
+    "C-0055"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0018",
+    "C-0034",
+    "C-0056"
+   ],
+   "targets_pass": false,
+   "no_new_failures": true,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-00157",
+   "pair_type": "regression",
+   "targets": [
+    "C-0016",
+    "C-0017",
+    "C-0046",
+    "C-0057"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01322",
+   "pair_type": "regression",
+   "targets": [
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0038"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00509",
+   "pair_type": "regression",
+   "targets": [
+    "C-0048"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0018",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00616",
+   "pair_type": "regression",
+   "targets": [
+    "C-0004",
+    "C-0016",
+    "C-0056",
+    "C-0057"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0016"
+   ],
+   "targets_pass": false,
+   "no_new_failures": true,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-00235",
+   "pair_type": "regression",
+   "targets": [
+    "C-0048",
+    "C-0056"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00979",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0050"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0004",
+    "C-0013",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0055",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01123",
+   "pair_type": "regression",
+   "targets": [
+    "C-0004",
+    "C-0045",
+    "C-0048",
+    "C-0050"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00283",
+   "pair_type": "regression",
+   "targets": [
+    "C-0048"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0018",
+    "C-0034",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": false,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-00431",
+   "pair_type": "regression",
+   "targets": [
+    "C-0017",
+    "C-0046"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0018",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00668",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0045"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0048",
+    "C-0050",
+    "C-0055",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00085",
+   "pair_type": "regression",
+   "targets": [
+    "C-0038",
+    "C-0048"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0018",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": false,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-00282",
+   "pair_type": "regression",
+   "targets": [
+    "C-0050"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0018",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01423",
+   "pair_type": "regression",
+   "targets": [
+    "C-0041",
+    "C-0044"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0018",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01214",
+   "pair_type": "regression",
+   "targets": [
+    "C-0050",
+    "C-0055"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0018",
+    "C-0055",
+    "C-0056"
+   ],
+   "targets_pass": false,
+   "no_new_failures": true,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-01327",
+   "pair_type": "regression",
+   "targets": [
+    "C-0018",
+    "C-0041",
+    "C-0050",
+    "C-0075"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0075"
+   ],
+   "targets_pass": false,
+   "no_new_failures": true,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-00760",
+   "pair_type": "regression",
+   "targets": [
+    "C-0016",
+    "C-0041",
+    "C-0057"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0016"
+   ],
+   "targets_pass": false,
+   "no_new_failures": true,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-00970",
+   "pair_type": "regression",
+   "targets": [
+    "C-0045",
+    "C-0048"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00158",
+   "pair_type": "regression",
+   "targets": [
+    "C-0041"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01124",
+   "pair_type": "regression",
+   "targets": [
+    "C-0017",
+    "C-0045",
+    "C-0048"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00048",
+   "pair_type": "regression",
+   "targets": [
+    "C-0017",
+    "C-0038"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00722",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0013",
+    "C-0056"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0004",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0045",
+    "C-0048",
+    "C-0050",
+    "C-0055"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00403",
+   "pair_type": "regression",
+   "targets": [
+    "C-0013",
+    "C-0041"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01064",
+   "pair_type": "regression",
+   "targets": [
+    "C-0048",
+    "C-0050",
+    "C-0056"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00237",
+   "pair_type": "full_fix",
+   "targets": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0050",
+    "C-0055",
+    "C-0056"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0034"
+   ],
+   "targets_pass": false,
+   "no_new_failures": true,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-00448",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0018",
+    "C-0055",
+    "C-0056"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0034",
+    "C-0050"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00778",
+   "pair_type": "regression",
+   "targets": [
+    "C-0044",
+    "C-0048"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01310",
+   "pair_type": "regression",
+   "targets": [
+    "C-0055"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00521",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0050"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0055",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00273",
+   "pair_type": "regression",
+   "targets": [
+    "C-0016",
+    "C-0044"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0018",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00267",
+   "pair_type": "regression",
+   "targets": [
+    "C-0034",
+    "C-0048"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0018",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00087",
+   "pair_type": "regression",
+   "targets": [
+    "C-0038"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00726",
+   "pair_type": "regression",
+   "targets": [
+    "C-0016",
+    "C-0018",
+    "C-0044",
+    "C-0075"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0075"
+   ],
+   "targets_pass": false,
+   "no_new_failures": true,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-00288",
+   "pair_type": "regression",
+   "targets": [
+    "C-0057"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0018",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00771",
+   "pair_type": "regression",
+   "targets": [
+    "C-0038",
+    "C-0055"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00848",
+   "pair_type": "full_fix",
+   "targets": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0034",
+    "C-0050",
+    "C-0055",
+    "C-0075"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": false,
+   "output_failures": [
+    "C-0018",
+    "C-0034",
+    "C-0056",
+    "C-0075"
+   ],
+   "targets_pass": false,
+   "no_new_failures": true,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-01331",
+   "pair_type": "regression",
+   "targets": [
+    "C-0057"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00428",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0017",
+    "C-0050",
+    "C-0055"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0018",
+    "C-0034",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00304",
+   "pair_type": "regression",
+   "targets": [
+    "C-0048"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0018",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01278",
+   "pair_type": "full_fix",
+   "targets": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0050",
+    "C-0055",
+    "C-0056"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0034"
+   ],
+   "targets_pass": false,
+   "no_new_failures": true,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-01060",
+   "pair_type": "regression",
+   "targets": [
+    "C-0075"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00268",
+   "pair_type": "regression",
+   "targets": [
+    "C-0045",
+    "C-0048"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0018",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00252",
+   "pair_type": "regression",
+   "targets": [
+    "C-0046"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00810",
+   "pair_type": "full_fix",
+   "targets": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0050",
+    "C-0055",
+    "C-0056"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0034"
+   ],
+   "targets_pass": false,
+   "no_new_failures": true,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-01272",
+   "pair_type": "regression",
+   "targets": [
+    "C-0017",
+    "C-0041",
+    "C-0046"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00362",
+   "pair_type": "regression",
+   "targets": [
+    "C-0038",
+    "C-0056"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00047",
+   "pair_type": "regression",
+   "targets": [
+    "C-0055"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00081",
+   "pair_type": "regression",
+   "targets": [
+    "C-0055"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00584",
+   "pair_type": "regression",
+   "targets": [
+    "C-0057"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00358",
+   "pair_type": "regression",
+   "targets": [
+    "C-0041",
+    "C-0045",
+    "C-0048",
+    "C-0057"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0018",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": false,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-00439",
+   "pair_type": "regression",
+   "targets": [
+    "C-0013",
+    "C-0044",
+    "C-0050"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0018",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00274",
+   "pair_type": "regression",
+   "targets": [
+    "C-0017",
+    "C-0046",
+    "C-0057"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0018",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00664",
+   "pair_type": "full_fix",
+   "targets": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0045",
+    "C-0048",
+    "C-0050",
+    "C-0055",
+    "C-0056"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01206",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0004",
+    "C-0055"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0041",
+    "C-0050",
+    "C-0056"
+   ],
+   "targets_pass": false,
+   "no_new_failures": true,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-00210",
+   "pair_type": "regression",
+   "targets": [
+    "C-0048",
+    "C-0057"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0018",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": false,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-01184",
+   "pair_type": "full_fix",
+   "targets": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0050",
+    "C-0055",
+    "C-0056"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0034"
+   ],
+   "targets_pass": false,
+   "no_new_failures": true,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-00992",
+   "pair_type": "regression",
+   "targets": [
+    "C-0075"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0018",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00286",
+   "pair_type": "regression",
+   "targets": [
+    "C-0038",
+    "C-0075"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0018",
+    "C-0056",
+    "C-0075"
+   ],
+   "targets_pass": false,
+   "no_new_failures": true,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-01035",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0013",
+    "C-0056"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0004",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0050",
+    "C-0055"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00310",
+   "pair_type": "regression",
+   "targets": [
+    "C-0017",
+    "C-0044",
+    "C-0045",
+    "C-0048",
+    "C-0055"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0018",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01358",
+   "pair_type": "regression",
+   "targets": [
+    "C-0034",
+    "C-0038",
+    "C-0075"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0075"
+   ],
+   "targets_pass": false,
+   "no_new_failures": true,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-00424",
+   "pair_type": "regression",
+   "targets": [
+    "C-0017",
+    "C-0038",
+    "C-0044",
+    "C-0046"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01375",
+   "pair_type": "regression",
+   "targets": [
+    "C-0018",
+    "C-0044"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01004",
+   "pair_type": "regression",
+   "targets": [
+    "C-0041",
+    "C-0057"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0018",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00198",
+   "pair_type": "regression",
+   "targets": [
+    "C-0075"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01393",
+   "pair_type": "regression",
+   "targets": [
+    "C-0004",
+    "C-0075"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0075"
+   ],
+   "targets_pass": false,
+   "no_new_failures": true,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-00094",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0004",
+    "C-0034",
+    "C-0056"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0050",
+    "C-0055"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01083",
+   "pair_type": "regression",
+   "targets": [
+    "C-0016",
+    "C-0017",
+    "C-0057"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00609",
+   "pair_type": "full_fix",
+   "targets": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0050",
+    "C-0055",
+    "C-0056"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0034"
+   ],
+   "targets_pass": false,
+   "no_new_failures": true,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-01445",
+   "pair_type": "full_fix",
+   "targets": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0050",
+    "C-0055",
+    "C-0056"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00818",
+   "pair_type": "regression",
+   "targets": [
+    "C-0004",
+    "C-0057"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00924",
+   "pair_type": "full_fix",
+   "targets": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0050",
+    "C-0055",
+    "C-0056"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00350",
+   "pair_type": "full_fix",
+   "targets": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0050",
+    "C-0055",
+    "C-0056"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0034"
+   ],
+   "targets_pass": false,
+   "no_new_failures": true,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-00360",
+   "pair_type": "regression",
+   "targets": [
+    "C-0075"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01194",
+   "pair_type": "regression",
+   "targets": [
+    "C-0075"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00894",
+   "pair_type": "regression",
+   "targets": [
+    "C-0075"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": false,
+   "output_failures": [
+    "C-0018",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-01197",
+   "pair_type": "regression",
+   "targets": [
+    "C-0044",
+    "C-0075"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00344",
+   "pair_type": "regression",
+   "targets": [
+    "C-0041",
+    "C-0075"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0018",
+    "C-0056",
+    "C-0075"
+   ],
+   "targets_pass": false,
+   "no_new_failures": true,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-01233",
+   "pair_type": "regression",
+   "targets": [
+    "C-0017",
+    "C-0056"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00000",
+   "pair_type": "full_fix",
+   "targets": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0045",
+    "C-0048",
+    "C-0050",
+    "C-0055",
+    "C-0056"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01296",
+   "pair_type": "full_fix",
+   "targets": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0050",
+    "C-0055",
+    "C-0056"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0034"
+   ],
+   "targets_pass": false,
+   "no_new_failures": true,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-00867",
+   "pair_type": "full_fix",
+   "targets": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0034",
+    "C-0050",
+    "C-0055",
+    "C-0075"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": false,
+   "output_failures": [
+    "C-0018",
+    "C-0056",
+    "C-0075"
+   ],
+   "targets_pass": false,
+   "no_new_failures": true,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-00109",
+   "pair_type": "full_fix",
+   "targets": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0050",
+    "C-0055",
+    "C-0056"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0034"
+   ],
+   "targets_pass": false,
+   "no_new_failures": true,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-00481",
+   "pair_type": "full_fix",
+   "targets": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0034",
+    "C-0050",
+    "C-0055"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0018",
+    "C-0034",
+    "C-0056"
+   ],
+   "targets_pass": false,
+   "no_new_failures": true,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-00406",
+   "pair_type": "full_fix",
+   "targets": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0050",
+    "C-0055",
+    "C-0056"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00090",
+   "pair_type": "full_fix",
+   "targets": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0050",
+    "C-0055",
+    "C-0056"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0034"
+   ],
+   "targets_pass": false,
+   "no_new_failures": true,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-00772",
+   "pair_type": "full_fix",
+   "targets": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0048",
+    "C-0050",
+    "C-0055",
+    "C-0056"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0034"
+   ],
+   "targets_pass": false,
+   "no_new_failures": true,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-00036",
+   "pair_type": "full_fix",
+   "targets": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0045",
+    "C-0048",
+    "C-0050",
+    "C-0055",
+    "C-0056"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0048"
+   ],
+   "targets_pass": false,
+   "no_new_failures": true,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-01070",
+   "pair_type": "full_fix",
+   "targets": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0050",
+    "C-0055",
+    "C-0056"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0034"
+   ],
+   "targets_pass": false,
+   "no_new_failures": true,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-01241",
+   "pair_type": "full_fix",
+   "targets": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0050",
+    "C-0055",
+    "C-0056"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0034"
+   ],
+   "targets_pass": false,
+   "no_new_failures": true,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-00462",
+   "pair_type": "full_fix",
+   "targets": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0050",
+    "C-0055",
+    "C-0056"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00628",
+   "pair_type": "full_fix",
+   "targets": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0041",
+    "C-0044",
+    "C-0050",
+    "C-0055",
+    "C-0056"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0034"
+   ],
+   "targets_pass": false,
+   "no_new_failures": true,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-00590",
+   "pair_type": "full_fix",
+   "targets": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0050",
+    "C-0055",
+    "C-0056"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0034"
+   ],
+   "targets_pass": false,
+   "no_new_failures": true,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-00886",
+   "pair_type": "full_fix",
+   "targets": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0034",
+    "C-0050",
+    "C-0055"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0018",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00369",
+   "pair_type": "full_fix",
+   "targets": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0034",
+    "C-0050",
+    "C-0055"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0018",
+    "C-0034",
+    "C-0056"
+   ],
+   "targets_pass": false,
+   "no_new_failures": true,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-00517",
+   "pair_type": "full_fix",
+   "targets": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0034",
+    "C-0050",
+    "C-0055"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0018",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01127",
+   "pair_type": "full_fix",
+   "targets": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0050",
+    "C-0055",
+    "C-0056"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0034"
+   ],
+   "targets_pass": false,
+   "no_new_failures": true,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-01426",
+   "pair_type": "full_fix",
+   "targets": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0050",
+    "C-0055",
+    "C-0056"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0034"
+   ],
+   "targets_pass": false,
+   "no_new_failures": true,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-01407",
+   "pair_type": "full_fix",
+   "targets": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0034",
+    "C-0038",
+    "C-0050",
+    "C-0055",
+    "C-0075"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0018",
+    "C-0056",
+    "C-0075"
+   ],
+   "targets_pass": false,
+   "no_new_failures": true,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-01314",
+   "pair_type": "full_fix",
+   "targets": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0050",
+    "C-0055",
+    "C-0056"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0034"
+   ],
+   "targets_pass": false,
+   "no_new_failures": true,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-00444",
+   "pair_type": "full_fix",
+   "targets": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0050",
+    "C-0055",
+    "C-0056"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0034"
+   ],
+   "targets_pass": false,
+   "no_new_failures": true,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-00572",
+   "pair_type": "full_fix",
+   "targets": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0050",
+    "C-0055",
+    "C-0056"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0034"
+   ],
+   "targets_pass": false,
+   "no_new_failures": true,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-00222",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0018"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0034",
+    "C-0050",
+    "C-0055",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00792",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0004",
+    "C-0055"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0050",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00168",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0016",
+    "C-0034",
+    "C-0056"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0004",
+    "C-0013",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0050",
+    "C-0055"
+   ],
+   "targets_pass": false,
+   "no_new_failures": true,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-01110",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0013"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0004",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0050",
+    "C-0055",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00113",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0013",
+    "C-0016"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0004",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0050",
+    "C-0055",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01129",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0034",
+    "C-0050"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0055",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01131",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0034"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0050",
+    "C-0055",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01169",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0004",
+    "C-0055"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0050",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00701",
+   "pair_type": "full_fix",
+   "targets": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0045",
+    "C-0048",
+    "C-0050",
+    "C-0055",
+    "C-0056"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00111",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0018",
+    "C-0050",
+    "C-0056"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0034",
+    "C-0055"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00773",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0017",
+    "C-0050"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0018",
+    "C-0034",
+    "C-0048",
+    "C-0055",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01352",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0034"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0050",
+    "C-0055",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00256",
+   "pair_type": "full_fix",
+   "targets": [
+    "C-0004",
+    "C-0013",
+    "C-0017",
+    "C-0034",
+    "C-0050",
+    "C-0055"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0018",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01053",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0050",
+    "C-0055"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01203",
+   "pair_type": "full_fix",
+   "targets": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0034",
+    "C-0041",
+    "C-0050",
+    "C-0055"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0018",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00334",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0034",
+    "C-0055"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0004",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0041",
+    "C-0050",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00002",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0016"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0004",
+    "C-0013",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0045",
+    "C-0048",
+    "C-0050",
+    "C-0055",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01408",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0034"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0038",
+    "C-0050",
+    "C-0055",
+    "C-0056",
+    "C-0075"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00054",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0018",
+    "C-0055"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0034",
+    "C-0050",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00485",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0016"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0004",
+    "C-0013",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0050",
+    "C-0055",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00888",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0055"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0050",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00429",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0013"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0004",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0050",
+    "C-0055",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01205",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0034"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0041",
+    "C-0050",
+    "C-0055",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00372",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0004",
+    "C-0055"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0050",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00960",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0050",
+    "C-0056"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0055"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01186",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0013",
+    "C-0017"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0004",
+    "C-0016",
+    "C-0018",
+    "C-0034",
+    "C-0050",
+    "C-0055",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00684",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0056"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0050",
+    "C-0055"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00241",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0017",
+    "C-0018"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0034",
+    "C-0050",
+    "C-0055",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00183",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0050"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0055",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00240",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0055"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0050",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00128",
+   "pair_type": "full_fix",
+   "targets": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0034",
+    "C-0050",
+    "C-0055"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0018",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00683",
+   "pair_type": "full_fix",
+   "targets": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0050",
+    "C-0055",
+    "C-0056"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0034"
+   ],
+   "targets_pass": false,
+   "no_new_failures": true,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-00536",
+   "pair_type": "full_fix",
+   "targets": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0034",
+    "C-0050",
+    "C-0055"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0018",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01093",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0004",
+    "C-0056"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0050",
+    "C-0055"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00815",
+   "pair_type": "regression",
+   "targets": [
+    "C-0038"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01100",
+   "pair_type": "regression",
+   "targets": [
+    "C-0013"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00303",
+   "pair_type": "regression",
+   "targets": [
+    "C-0013",
+    "C-0045",
+    "C-0048",
+    "C-0050"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0018",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00858",
+   "pair_type": "regression",
+   "targets": [
+    "C-0004",
+    "C-0075"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0018",
+    "C-0056",
+    "C-0075"
+   ],
+   "targets_pass": false,
+   "no_new_failures": true,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-00552",
+   "pair_type": "regression",
+   "targets": [
+    "C-0044",
+    "C-0075"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0018",
+    "C-0056",
+    "C-0075"
+   ],
+   "targets_pass": false,
+   "no_new_failures": true,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-01244",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0004",
+    "C-0055",
+    "C-0056"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0050"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00401",
+   "pair_type": "regression",
+   "targets": [
+    "C-0016",
+    "C-0017"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01364",
+   "pair_type": "regression",
+   "targets": [
+    "C-0038",
+    "C-0041",
+    "C-0048"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0018",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": false,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-01039",
+   "pair_type": "regression",
+   "targets": [
+    "C-0056"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01221",
+   "pair_type": "regression",
+   "targets": [
+    "C-0050"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0018",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01135",
+   "pair_type": "regression",
+   "targets": [
+    "C-0075"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": false,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-00730",
+   "pair_type": "regression",
+   "targets": [
+    "C-0075"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01308",
+   "pair_type": "regression",
+   "targets": [
+    "C-0004",
+    "C-0034",
+    "C-0038"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00830",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0004",
+    "C-0017",
+    "C-0056"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0013",
+    "C-0016",
+    "C-0018",
+    "C-0034",
+    "C-0050",
+    "C-0055"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01413",
+   "pair_type": "regression",
+   "targets": [
+    "C-0038"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0018",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00381",
+   "pair_type": "regression",
+   "targets": [
+    "C-0034",
+    "C-0045",
+    "C-0048",
+    "C-0057"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0018",
+    "C-0034",
+    "C-0056"
+   ],
+   "targets_pass": false,
+   "no_new_failures": true,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-01089",
+   "pair_type": "full_fix",
+   "targets": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0050",
+    "C-0055",
+    "C-0056"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0034"
+   ],
+   "targets_pass": false,
+   "no_new_failures": true,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-01003",
+   "pair_type": "regression",
+   "targets": [
+    "C-0038",
+    "C-0041",
+    "C-0048",
+    "C-0057"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0018",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00440",
+   "pair_type": "regression",
+   "targets": [
+    "C-0013",
+    "C-0045",
+    "C-0048"
+   ],
+   "missing": false,
+   "yaml_valid": false,
+   "workload_kept": false,
+   "targets_pass": false,
+   "no_new_failures": false,
+   "output_failures": null,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-00942",
+   "pair_type": "regression",
+   "targets": [
+    "C-0004",
+    "C-0018",
+    "C-0041"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00718",
+   "pair_type": "regression",
+   "targets": [
+    "C-0050",
+    "C-0075"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00207",
+   "pair_type": "regression",
+   "targets": [
+    "C-0045",
+    "C-0048"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0018",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": false,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-00914",
+   "pair_type": "regression",
+   "targets": [
+    "C-0034",
+    "C-0041"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00295",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0017",
+    "C-0050"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0018",
+    "C-0034",
+    "C-0055",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01432",
+   "pair_type": "regression",
+   "targets": [
+    "C-0017"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00931",
+   "pair_type": "regression",
+   "targets": [
+    "C-0045",
+    "C-0048"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01384",
+   "pair_type": "regression",
+   "targets": [
+    "C-0038",
+    "C-0056"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00900",
+   "pair_type": "regression",
+   "targets": [
+    "C-0017",
+    "C-0034",
+    "C-0046",
+    "C-0057"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0018",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01027",
+   "pair_type": "regression",
+   "targets": [
+    "C-0016",
+    "C-0034",
+    "C-0075"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0018",
+    "C-0056",
+    "C-0075"
+   ],
+   "targets_pass": false,
+   "no_new_failures": true,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-00153",
+   "pair_type": "regression",
+   "targets": [
+    "C-0004",
+    "C-0041",
+    "C-0075"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0075"
+   ],
+   "targets_pass": false,
+   "no_new_failures": true,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-00829",
+   "pair_type": "full_fix",
+   "targets": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0050",
+    "C-0055",
+    "C-0056"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0034"
+   ],
+   "targets_pass": false,
+   "no_new_failures": true,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-00791",
+   "pair_type": "full_fix",
+   "targets": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0017",
+    "C-0018",
+    "C-0034",
+    "C-0050",
+    "C-0055",
+    "C-0056"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0034"
+   ],
+   "targets_pass": false,
+   "no_new_failures": true,
+   "strict": false
+  },
+  {
+   "id": "ksfix2-test-00379",
+   "pair_type": "regression",
+   "targets": [
+    "C-0050"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0018",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00202",
+   "pair_type": "partial_fix",
+   "targets": [
+    "C-0017",
+    "C-0018"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [
+    "C-0004",
+    "C-0013",
+    "C-0016",
+    "C-0034",
+    "C-0050",
+    "C-0055",
+    "C-0056"
+   ],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01082",
+   "pair_type": "regression",
+   "targets": [
+    "C-0046"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00973",
+   "pair_type": "regression",
+   "targets": [
+    "C-0004"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-01068",
+   "pair_type": "regression",
+   "targets": [
+    "C-0017"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00180",
+   "pair_type": "regression",
+   "targets": [
+    "C-0046"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  },
+  {
+   "id": "ksfix2-test-00102",
+   "pair_type": "regression",
+   "targets": [
+    "C-0048"
+   ],
+   "missing": false,
+   "yaml_valid": true,
+   "workload_kept": true,
+   "output_failures": [],
+   "targets_pass": true,
+   "no_new_failures": true,
+   "strict": true
+  }
+ ]
+}
