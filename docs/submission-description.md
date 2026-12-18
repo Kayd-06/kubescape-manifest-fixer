@@ -45,3 +45,4 @@ Static Kubescape compliance and workload identity do not guarantee runtime compa
 - **Hugging Face Dataset (Dataset v2 + dataset card):** `https://huggingface.co/datasets/kunald2506/kubescape-manifest-fixer-dataset-v2`
 - **Kaggle Model (open weights + documentation):** `https://www.kaggle.com/models/kunald06/kubescape-manifest-fixer-qwen3-5-4b`
 - **Kaggle Dataset (optional, if published separately):** `https://www.kaggle.com/datasets/kunald06/kubescape-manifest-fixer-dataset-v2`
+- **Source / Reproducibility Repository:** https://github.com/Kayd-06/kubescape-manifest-fixer
